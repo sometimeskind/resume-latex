@@ -5,11 +5,13 @@
 \nopagenumbers{}
 \linespread{1.15}
 
-\usepackage[utf8]{inputenc}
-\usepackage{textcomp}
 \usepackage[scale=0.9]{geometry}
 
-\date{02/02/2022}
+% "A -> B" for promotions and moves within one position.
+\newcommand{\then}{$\,\to\,$}
+
+% Vertical gap between consecutive entries in a section.
+\newcommand{\entrygap}{\vspace*{3mm}}
 
 \name{Tom}{Ruttle}
 \email{tom@tomruttle.com}
@@ -19,87 +21,79 @@
 
 \makecvtitle
 
-% TODO Why does moderncv add so much space beneath cvcolumns?
+% cvcolumns leaves a lot of space above and below itself; pull it back in.
 \vspace*{-10mm}
 
 \section{Overview}
 
-\small{
-  \begin{cvcolumns}
-    \cvcolumn
-      {Languages}
-      {
-        \begin{itemize}
-          \item Typescript
-          \item Golang
-        \end{itemize}
-      }
+% Everything from here on is set one size smaller than the 11pt base.
+\small
 
-    \cvcolumn
-      {Team}
-      {
-        \begin{itemize}
-          \item Servant-Leadership
-          \item Remote-First
-          \item XP
-        \end{itemize}
-      }
+\begin{cvcolumns}
+  \cvcolumn{Languages}{
+    \begin{itemize}
+      \item Typescript
+      \item Golang
+    \end{itemize}
+  }
 
-    \cvcolumn
-      {Tools}
-      {
-        \begin{itemize}
-          \item Docker
-          \item Kubernetes
-          \item Terraform
-        \end{itemize}
-      }
+  \cvcolumn{Team}{
+    \begin{itemize}
+      \item Servant-Leadership
+      \item Remote-First
+      \item XP
+    \end{itemize}
+  }
 
-    \cvcolumn
-      {Concepts}
-      {
-        \begin{itemize}
-          \item Microservices
-          \item Infrastructure As Code
-          \item Quality
-        \end{itemize}
-      }
-  \end{cvcolumns}
-}
+  \cvcolumn{Tools}{
+    \begin{itemize}
+      \item Docker
+      \item Kubernetes
+      \item Terraform
+    \end{itemize}
+  }
 
-% TODO Why does moderncv add so much space beneath cvcolumns?
+  \cvcolumn{Concepts}{
+    \begin{itemize}
+      \item Microservices
+      \item Infrastructure As Code
+      \item Quality
+    \end{itemize}
+  }
+\end{cvcolumns}
+
 \vspace*{-5mm}
 
 \section{Experience}
 
 \cventry
   {2019--}
-  {Senior Consultant $\,\to\,$ Lead Consultant}
+  {Senior Consultant \then{} Lead Consultant}
   {Thoughtworks}
   {Berlin}
   {www.thoughtworks.com}
   {
-		Consultant developer applying agile methodologies to solve a variety of technology-adjacent problems.
+    Consultant developer applying agile methodologies to solve a variety of technology-adjacent problems.
     \begin{itemize}
       \item Currently leading a team of engineers delivering the navigation component of a brand homepage (1M+ monthly unique pageviews)
-			\begin{itemize}
-				\item micro-frontend architecture, AWS infrastructure
-			\end{itemize}
-			\item Led a team of a dozen engineers, distributed between Germany and India, that delivered cloud functionality for an enterprise IOT R\&D project
-			\begin{itemize}
-				\item golang microservices, Azure infrastructure
-			\end{itemize}
-			\item \emph{Performance Partner}: Responsible for joint goal setting and assessment for five engineers
+      \begin{itemize}
+        \item micro-frontend architecture, AWS infrastructure
+      \end{itemize}
+      \item Led a team of a dozen engineers, distributed between Germany and India, that delivered cloud functionality for an enterprise IOT R\&D project
+      \begin{itemize}
+        \item golang microservices, Azure infrastructure
+      \end{itemize}
+      \item \emph{Performance Partner}: Responsible for joint goal setting and assessment for five engineers
     \end{itemize}
-	}
+  }
 
-\vspace*{3mm}
+\entrygap
 
 \cventry
   {2015--2019}
-  {Software Engineer $\,\to\,$ Senior Software Engineer}
+  {Software Engineer \then{} Senior Software Engineer}
   {Tes}
-  {London $\,\to\,$ Remote}
+  {London \then{} Remote}
   {www.tes.com}
   {
     Part of an agile, cross-functional team incrementally improving products for educators and students around the globe. Mostly focussed on the \emph{Employer Portal}.
@@ -112,11 +106,11 @@
     \end{itemize}
   }
 
-\vspace*{3mm}
+\entrygap
 
 \cventry
   {2012--2015}
-  {Junior Drupal Developer $\,\to\,$ Developer}
+  {Junior Drupal Developer \then{} Developer}
   {BMJ}
   {London}
   {www.bmj.com}
@@ -130,13 +124,13 @@
     \end{itemize}
   }
 
-\vspace*{3mm}
+\entrygap
 
 \cventry
   {2010--2012}
   {Drupal Product Consultant}
   {Firmstep}
-  {Cambridge $\,\to\,$ Remote}
+  {Cambridge \then{} Remote}
   {www.firmstep.com}
   {
     Delivering highly-customised Drupal 7 websites to customers in the public sector.
@@ -151,7 +145,7 @@
 
 \cventry
   {2006--2010}
-  {Master of Physics (\small{MPHYS}) in Physics with Philosophy}
+  {Master of Physics (MPHYS) in Physics with Philosophy}
   {University of York}
   {}
   {2:1}
@@ -161,18 +155,10 @@
 
 \section{Extra-Curricular}
 
-\cvitem
-  {CKA}
-  {
-		Became a Certified Kubernetes Administrator in February 2022
-  }
+\cvitem{CKA}{Became a Certified Kubernetes Administrator in February 2022}
 
-\vspace*{3mm}
+\entrygap
 
-\cvitem
-	{Homelab}
-  {
-		Provisioning and tinkering with a bare-metal k8s cluster.
-  }
+\cvitem{Homelab}{Provisioning and tinkering with a bare-metal k8s cluster.}
 
 \end{document}

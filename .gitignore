@@ -4,3 +4,5 @@
 *.fls
 *.out
 *.synctex.gz
+*.toc
+*.xdv
