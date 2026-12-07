@@ -1,9 +1,10 @@
 \documentclass[11pt, a4paper, sans]{moderncv}
 
+\moderncvcolor{black}
 \moderncvstyle{classic}
-\moderncvcolor{burgundy}
+\colorlet{firstnamecolor}{lastnamecolor}
 \nopagenumbers{}
-\linespread{1.05}
+\linespread{1.15}
 
 \usepackage[scale=0.92]{geometry}
 
@@ -11,7 +12,7 @@
 \newcommand{\then}{$\,\to\,$}
 
 % Vertical gap between consecutive entries in a section.
-\newcommand{\entrygap}{\vspace*{1.5mm}}
+\newcommand{\entrygap}{\vspace*{3.5mm}}
 
 \name{Tom}{Prins}
 \email{tom@prins.id}
@@ -22,15 +23,13 @@
 \makecvtitle
 
 % moderncv leaves a lot of space below the title; pull it back in.
-\vspace*{-10mm}
+\vspace*{-8mm}
 
 \section{Profile}
 
 \cvitem{}{
-  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and changing how teams ship---most recently onto agentic workflows.
+  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and changing how teams ship -- most recently onto agentic workflows.
 }
-\cvitem{Leadership}{People management, hiring, change management, product engineering, servant leadership, distributed teams}
-\cvitem{Systems}{Agentic workflows \& MCP, domain modelling \& ontologies, CI/CD \& observability, microservices, Kubernetes, GitOps, Terraform, Azure}
 
 \section{Experience}
 
@@ -42,13 +41,12 @@
   {www.gropyus.com}
   {
     \emph{Parental leave: Oct 2024 -- Jan 2025, Aug 2026 -- Jan 2027}\\
-    Engineering lead with direct people management (weekly 1:1s, performance reviews, career growth) across two cross-functional product teams of up to five engineers plus product and design.
+    Engineering manager and technical lead at a modular construction-tech company, spanning smart-factory manufacturing and onsite assembly.
     \begin{itemize}
-      \item Led the Onsite Software team's shift to Claude-driven workflows---moving to Kanban, PRD-driven specs, custom skills, and parallel background agents, bringing the PM onto the same tooling, and coaching engineers from hand-coding to directing and reviewing agents.
-      \item Led the MES team across a complex multi-stakeholder boundary, defining greenfield requirements and shipping the \emph{Process Designer}---software enabling factory engineers to decompose blueprints and verify robotic assembly steps for lot-size-one production.
-      \item Partnered directly with product and construction-site crews on the Onsite Software team to turn field pain points into roadmap priorities while staying hands-on with delivery.
-      \item Hired three engineers; grew engineers through promotions (junior \then{} senior, mid \then{} senior, senior \then{} staff).
-      \item Collaborated across teams with data engineering throughout to model product entities and relationships in the company's shared ontology and data lake (SPARQL).
+      \item Led a product team's shift to agentic workflows -- moving to Kanban, PRD-driven specs, custom skills, and parallel background agents, bringing the PM onto the same tooling, and coaching engineers from hand-coding to directing and reviewing agents.
+      \item Led a smart-factory orchestration team across a complex multi-stakeholder boundary, defining greenfield requirements and shipping the \emph{Process Designer} -- software enabling factory engineers to decompose blueprints and verify robotic assembly steps for lot-size-one production.
+      \item Partner directly with product to shape and deliver roadmaps -- joining user and stakeholder interviews, providing technical analysis, and proposing ranges of technical solutions for stated problems.
+      \item Work closely with the data team to model domain entities and relationships in the company-wide LoD ontology.
     \end{itemize}
   }
 
@@ -61,7 +59,7 @@
   {Berlin}
   {www.thoughtworks.com}
   {
-    Led embedded client delivery teams on enterprise agile transformations, working alongside client engineers and managers to adopt modern delivery and engineering practices (testing, CI/CD, observability, safe releases).
+    Led embedded delivery teams on enterprise agile transformations, working alongside client engineers and managers to adopt modern delivery practices (testing, CI/CD, observability, safe releases, servant leadership).
     \begin{itemize}
       \item Led a team of engineers delivering the navigation component of a brand homepage (1M+ monthly unique pageviews) on a micro-frontend architecture and AWS.
       \item Led a team of a dozen engineers, distributed between Germany and India, delivering cloud functionality for an enterprise IoT R\&D project (Go microservices on Azure).
@@ -113,7 +111,7 @@
 
 \section{Projects}
 
-\cvitem{Software Factory}{Built a multi-stage delivery pipeline (assess, work, review, deploy-check, merge) orchestrating Claude Code across personal repos, with least-privilege tokens, schema-validated handoffs, and review gates.}
-\cvitem{Homelab}{Operate a bare-metal Talos Kubernetes cluster (Terraform, ArgoCD GitOps) hosting sensitive personal data (mail, documents, finances) isolated from agent access, alongside audited OIDC-backed MCP apps and Prefect data pipelines.}
+\cvitem{}{Operate a Talos Kubernetes homelab (Terraform, ArgoCD GitOps) hosting personal data isolated from agent access, plus audited OIDC MCP apps and Prefect pipelines.}
+\cvitem{}{Built a multi-stage software factory (assess, work, review, deploy-check, merge) orchestrating agents to automate the growth and maintenance of the homelab, with least-privilege tokens, schema-validated handoffs, and review gates.}
 
 \end{document}
