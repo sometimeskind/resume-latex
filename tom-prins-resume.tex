@@ -3,15 +3,15 @@
 \moderncvstyle{classic}
 \moderncvcolor{burgundy}
 \nopagenumbers{}
-\linespread{1.15}
+\linespread{1.05}
 
-\usepackage[scale=0.9]{geometry}
+\usepackage[scale=0.92]{geometry}
 
 % "A -> B" for promotions and moves within one position.
 \newcommand{\then}{$\,\to\,$}
 
 % Vertical gap between consecutive entries in a section.
-\newcommand{\entrygap}{\vspace*{3mm}}
+\newcommand{\entrygap}{\vspace*{1.5mm}}
 
 \name{Tom}{Prins}
 \email{tom@prins.id}
@@ -21,69 +21,51 @@
 
 \makecvtitle
 
-% cvcolumns leaves a lot of space above and below itself; pull it back in.
+% moderncv leaves a lot of space below the title; pull it back in.
 \vspace*{-10mm}
 
-\section{Overview}
+\section{Profile}
 
-% Overview is set one size smaller than the 11pt body text.
-{\small
-\begin{cvcolumns}
-  \cvcolumn{Languages}{
-    \begin{itemize}
-      \item TypeScript
-      \item Golang
-    \end{itemize}
-  }
-
-  \cvcolumn{Team}{
-    \begin{itemize}
-      \item Servant-Leadership
-      \item Remote-First
-      \item XP
-    \end{itemize}
-  }
-
-  \cvcolumn{Tools}{
-    \begin{itemize}
-      \item Docker
-      \item Kubernetes
-      \item Terraform
-    \end{itemize}
-  }
-
-  \cvcolumn{Concepts}{
-    \begin{itemize}
-      \item Microservices
-      \item Infrastructure As Code
-      \item Quality
-    \end{itemize}
-  }
-\end{cvcolumns}\par
+\cvitem{}{
+  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and changing how teams ship---most recently onto agentic workflows.
 }
-
-\vspace*{-5mm}
+\cvitem{Leadership}{People management, hiring, change management, product engineering, servant leadership, distributed teams}
+\cvitem{Systems}{Agentic workflows \& MCP, domain modelling \& ontologies, CI/CD \& observability, microservices, Kubernetes, GitOps, Terraform, Azure}
 
 \section{Experience}
 
 \cventry
-  {2019--}
+  {2022--}
+  {Lead Engineer}
+  {Gropyus}
+  {Berlin (hybrid)}
+  {www.gropyus.com}
+  {
+    \emph{Parental leave: Oct 2024 -- Jan 2025, Aug 2026 -- Jan 2027}\\
+    Engineering lead with direct people management (weekly 1:1s, performance reviews, career growth) across two cross-functional product teams of up to five engineers plus product and design.
+    \begin{itemize}
+      \item Led the Onsite Software team's shift to Claude-driven workflows---moving to Kanban, PRD-driven specs, custom skills, and parallel background agents, bringing the PM onto the same tooling, and coaching engineers from hand-coding to directing and reviewing agents.
+      \item Led the MES team across a complex multi-stakeholder boundary, defining greenfield requirements and shipping the \emph{Process Designer}---software enabling factory engineers to decompose blueprints and verify robotic assembly steps for lot-size-one production.
+      \item Partnered directly with product and construction-site crews on the Onsite Software team to turn field pain points into roadmap priorities while staying hands-on with delivery.
+      \item Hired three engineers; grew engineers through promotions (junior \then{} senior, mid \then{} senior, senior \then{} staff).
+      \item Collaborated across teams with data engineering throughout to model product entities and relationships in the company's shared ontology and data lake (SPARQL).
+    \end{itemize}
+  }
+
+\entrygap
+
+\cventry
+  {2019--2022}
   {Senior Consultant \then{} Lead Consultant}
   {Thoughtworks}
   {Berlin}
   {www.thoughtworks.com}
   {
-    Consultant developer applying agile methodologies to solve a variety of technology-adjacent problems.
+    Led embedded client delivery teams on enterprise agile transformations, working alongside client engineers and managers to adopt modern delivery and engineering practices (testing, CI/CD, observability, safe releases).
     \begin{itemize}
-      \item Currently leading a team of engineers delivering the navigation component of a brand homepage (1M+ monthly unique pageviews)
-      \begin{itemize}
-        \item micro-frontend architecture, AWS infrastructure
-      \end{itemize}
-      \item Led a team of a dozen engineers, distributed between Germany and India, that delivered cloud functionality for an enterprise IoT R\&D project
-      \begin{itemize}
-        \item Go microservices, Azure infrastructure
-      \end{itemize}
-      \item \emph{Performance Partner}: Responsible for joint goal setting and assessment for five engineers
+      \item Led a team of engineers delivering the navigation component of a brand homepage (1M+ monthly unique pageviews) on a micro-frontend architecture and AWS.
+      \item Led a team of a dozen engineers, distributed between Germany and India, delivering cloud functionality for an enterprise IoT R\&D project (Go microservices on Azure).
+      \item \emph{Performance Partner}: coached five engineers on career development, goal setting, and performance assessments.
     \end{itemize}
   }
 
@@ -96,48 +78,26 @@
   {London \then{} Remote}
   {www.tes.com}
   {
-    Part of an agile, cross-functional team incrementally improving products for educators and students around the globe. Mostly focussed on the \emph{Employer Portal}.
+    Cross-functional agile team building products for educators worldwide, focused on the \emph{Employer Portal}.
     \begin{itemize}
-      \item Recognised for writing maintainable, testable, readable code whether working on greenfield projects, large-scale refactors, or legacy-code maintenance.
-      \item Instrumental in the adoption of much of the technology stack, and many of the coding patterns, now used across the department.
-      \item Ran the technical portion of our Engineer interviews (an hour-long code-pairing exercise).
-      \item Mentor for other Engineers in the department.
-      \item \emph{Project Parent}: Entailed gathering technical requirements, writing story tickets, and managing resources.
+      \item Drove adoption of much of the technology stack and many of the practices later used across the department.
+      \item Owned the technical stage of engineering interviews, and mentored engineers across the department.
+      \item Acted as tech lead for a small breakaway team delivering a major feature, owning technical scoping and delivery.
     \end{itemize}
   }
 
 \entrygap
 
 \cventry
-  {2012--2015}
-  {Junior Drupal Developer \then{} Developer}
-  {BMJ}
-  {London}
-  {www.bmj.com}
+  {2010--2015}
+  {Earlier roles}
+  {BMJ, Firmstep}
+  {London, Cambridge}
+  {}
   {
-    Lead developer and part-time Scrum master for BMJ Quality and BMJ Job Reviews API.
     \begin{itemize}
-      \item Self-taught PHP \& Drupal, and later Node.js \& Angular.js.
-      \item Managed major refactor of a large Drupal application: monolithic codebase was broken down into loosely-coupled modules.
-      \item \emph{Voice of Technology} on a company steering committee.
-      \item Designed and wrote the bulk of a Node.js hypermedia API supporting an Angular 1.0 front-end.
-    \end{itemize}
-  }
-
-\entrygap
-
-\cventry
-  {2010--2012}
-  {Drupal Product Consultant}
-  {Firmstep}
-  {Cambridge \then{} Remote}
-  {www.firmstep.com}
-  {
-    Delivering highly-customised Drupal 7 websites to customers in the public sector.
-    \begin{itemize}
-      \item Devised and ran training for groups of up to a dozen people at all levels of IT experience.
-      \item Wrote documentation for both internal and customer use.
-      \item Liaised between project management, customers, and developers.
+      \item \textbf{Developer, BMJ} (2012--2015): lead developer and part-time Scrum master; led a major refactor of a monolithic Drupal application; \emph{Voice of Technology} on a company steering committee.
+      \item \textbf{Product Consultant, Firmstep} (2010--2012): delivered public-sector Drupal websites; ran customer training.
     \end{itemize}
   }
 
@@ -145,20 +105,15 @@
 
 \cventry
   {2006--2010}
-  {Master of Physics (MPHYS) in Physics with Philosophy}
+  {MPhys in Physics with Philosophy}
   {University of York}
   {}
   {2:1}
-  {
-    Thesis required computationally modelling a quantum particle using Fortran 95.
-  }
+  {}
 
-\section{Extra-Curricular}
+\section{Projects}
 
-\cvitem{CKA}{Became a Certified Kubernetes Administrator in February 2022}
-
-\entrygap
-
-\cvitem{Homelab}{Provisioning and tinkering with a bare-metal k8s cluster.}
+\cvitem{Software Factory}{Built a multi-stage delivery pipeline (assess, work, review, deploy-check, merge) orchestrating Claude Code across personal repos, with least-privilege tokens, schema-validated handoffs, and review gates.}
+\cvitem{Homelab}{Operate a bare-metal Talos Kubernetes cluster (Terraform, ArgoCD GitOps) hosting sensitive personal data (mail, documents, finances) isolated from agent access, alongside audited OIDC-backed MCP apps and Prefect data pipelines.}
 
 \end{document}
