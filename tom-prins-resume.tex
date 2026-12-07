@@ -4,15 +4,25 @@
 \moderncvstyle{classic}
 \colorlet{firstnamecolor}{lastnamecolor}
 \nopagenumbers{}
-\linespread{1.15}
+\linespread{1.17}
 
 \usepackage[scale=0.92]{geometry}
+
+% Thinner section rules than moderncv's default 0.95ex slab.
+\makeatletter
+\RenewDocumentCommand{\section}{sm}{%
+  \par\addvspace{3ex}%
+  \phantomsection{}%
+  \addcontentsline{toc}{section}{#2}%
+  \cvitem[0ex]{\strut\raggedleft\raisebox{0.4ex}{\color{bodyrulecolor}\rule{\hintscolumnwidth}{0.25ex}}}{\strut\sectionstyle{#2}}%
+  \par\nobreak\addvspace{1.1ex}\@afterheading}
+\makeatother
 
 % "A -> B" for promotions and moves within one position.
 \newcommand{\then}{$\,\to\,$}
 
 % Vertical gap between consecutive entries in a section.
-\newcommand{\entrygap}{\vspace*{3.5mm}}
+\newcommand{\entrygap}{\vspace*{4mm}}
 
 \name{Tom}{Prins}
 \email{tom@prins.id}
@@ -23,12 +33,12 @@
 \makecvtitle
 
 % moderncv leaves a lot of space below the title; pull it back in.
-\vspace*{-8mm}
+\vspace*{-7mm}
 
 \section{Profile}
 
 \cvitem{}{
-  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and changing how teams ship -- most recently onto agentic workflows.
+  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and improving how teams ship.
 }
 
 \section{Experience}
@@ -94,7 +104,7 @@
   {}
   {
     \begin{itemize}
-      \item \textbf{Developer, BMJ} (2012--2015): lead developer and part-time Scrum master; led a major refactor of a monolithic Drupal application; \emph{Voice of Technology} on a company steering committee.
+      \item \textbf{Developer, BMJ} (2012--2015): led major Drupal monolith refactor; \emph{Voice of Technology} on steering committee.
       \item \textbf{Product Consultant, Firmstep} (2010--2012): delivered public-sector Drupal websites; ran customer training.
     \end{itemize}
   }
@@ -109,9 +119,8 @@
   {2:1}
   {}
 
-\section{Projects}
+\section{Homelab}
 
-\cvitem{}{Operate a Talos Kubernetes homelab (Terraform, ArgoCD GitOps) hosting personal data isolated from agent access, plus audited OIDC MCP apps and Prefect pipelines.}
-\cvitem{}{Built a multi-stage software factory (assess, work, review, deploy-check, merge) orchestrating agents to automate the growth and maintenance of the homelab, with least-privilege tokens, schema-validated handoffs, and review gates.}
+\cvitem{}{Kubernetes cluster managed via IaC and GitOps, with services fed by Prefect data pipelines. Expanded and maintained by a custom software factory using least-privilege tokens, schema-validated handoffs, and review gates. Agent access to personal data shaped by RBAC, workflow policies, and audited OIDC MCP apps.}
 
 \end{document}
