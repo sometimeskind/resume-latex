@@ -13,13 +13,8 @@
 \hyphenpenalty=10000
 \emergencystretch=1.5em
 
-% Suppress icon-font glyphs from PDF text extraction while keeping them visible.
-\AtBeginDocument{%
-  \DeclareRobustCommand{\locationsymbol}{\BeginAccSupp{ActualText={}}{\faLocationDot}\EndAccSupp{}~}%
-  \DeclareRobustCommand{\emailsymbol}{\BeginAccSupp{ActualText={}}{\faEnvelope[regular]}\EndAccSupp{}~}%
-  \DeclareRobustCommand{\linkedinsocialsymbol}{\BeginAccSupp{ActualText={}}{\faLinkedin}\EndAccSupp{}~}%
-  \DeclareRobustCommand{\githubsocialsymbol}{\BeginAccSupp{ActualText={}}{\faGithub}\EndAccSupp{}~}%
-}
+% Suppress icon-font glyphs from PDF text extraction while keeping icons aligned.
+\DeclareRobustCommand{\hdrsym}[1]{\BeginAccSupp{ActualText={}}\makebox[1.15em][c]{#1}\EndAccSupp{}\hspace{0.25em}}
 
 % Thinner section rules than moderncv's default 0.95ex slab.
 \makeatletter
@@ -38,10 +33,12 @@
 \newcommand{\entrygap}{\vspace*{2.5mm}}
 
 \name{Tom}{Prins}
-\address{\locationsymbol Berlin}{}{}
-\email{tom@prins.id}
-\social[linkedin][linkedin.com/in/prins-tom]{linkedin.com/in/prins-tom}
-\social[github][github.com/sometimeskind]{github.com/sometimeskind}
+\extrainfo{%
+  \begin{tabular}[b]{@{}l@{\hspace{1.4em}}l@{}}
+    \hdrsym{\faLocationDot}Berlin & \hdrsym{\faLinkedin}\href{https://linkedin.com/in/prins-tom}{linkedin.com/in/prins-tom} \\
+    \hdrsym{\faEnvelope[regular]}\href{mailto:tom@prins.id}{tom@prins.id} & \hdrsym{\faGithub}\href{https://github.com/sometimeskind}{github.com/sometimeskind}
+  \end{tabular}%
+}
 
 \begin{document}
 
@@ -53,14 +50,14 @@
 \section{Profile}
 
 \cvitem{}{
-  Engineering leader with 15+ years in software, from development and enterprise consultancy to managing distributed product teams. Track record of growing engineers, navigating complex organisational boundaries, and improving how teams ship.
+  Hands-on Engineering Manager with 15+ years across software engineering, enterprise consultancy, and leading distributed product teams. Track record of hiring and growing engineers, navigating complex organisational boundaries, and modernising how teams ship.
 }
 
 \section{Experience}
 
 \cventry
   {2023--Present}
-  {Lead Engineer}
+  {Lead Engineer / Engineering Manager}
   {Gropyus}
   {Berlin (hybrid)}
   {www.gropyus.com}
@@ -71,8 +68,7 @@
       \item Led a cross-functional product team (4 senior engineers, product, design) through a shift to agentic workflows -- moving to Kanban, PRD-driven specs, custom skills, and parallel background agents, bringing the PM onto the same tooling, and coaching engineers from hand-coding to directing and reviewing agents.
       \item Led a smart-factory orchestration team (6 engineers from mid-level to staff, plus product and design) across a complex multi-stakeholder boundary, defining greenfield requirements and shipping the \emph{Process Designer} -- a Kotlin, TypeScript, Next.js, and PostgreSQL service enabling factory engineers to decompose blueprints and verify robotic assembly steps for lot-size-one production.
       \item Line-managed all engineers across both teams (weekly 1:1s, performance reviews, onboarding); hired 3 senior engineers and supported promotions from mid-level to senior and senior to staff.
-      \item Partner directly with product to shape and deliver roadmaps -- joining user and stakeholder interviews, providing technical analysis, and proposing ranges of technical solutions for stated problems.
-      \item Work closely with the data team to model domain entities and relationships in the company-wide LoD ontology.
+      \item Co-own product roadmaps and cross-org boundaries -- partnering with product on discovery and scope trade-offs, and with the data team's tech lead to align product domains with the company-wide ontology.
     \end{itemize}
   }
 
@@ -87,7 +83,7 @@
   {
     Led embedded delivery teams on enterprise agile transformations, working alongside client engineers and managers to adopt modern delivery practices (testing, CI/CD, observability, safe releases, servant leadership).
     \begin{itemize}
-      \item Led a team of engineers delivering the navigation component of a brand homepage on a micro-frontend architecture and AWS.
+      \item Led a team delivering a shared navigation micro-frontend on AWS for a major German luxury automaker, maintaining pixel-perfect cross-device consistency across numerous subpages and teams.
       \item Led a team of a dozen engineers, distributed between Germany and India, building the cloud backend serving over-the-air firmware updates to custom chips (enterprise IoT R\&D; Go microservices on Azure).
       \item \emph{Performance Partner:} coached five engineers on career development, goal setting, and performance assessments.
     \end{itemize}
@@ -135,8 +131,8 @@
   {2:1}
   {}
 
-\section{Homelab}
+\section{Projects}
 
-\cvitem{}{Kubernetes cluster managed via IaC and GitOps, with services fed by Prefect data pipelines. Expanded and maintained by a custom software factory using least-privilege tokens, schema-validated handoffs, and review gates. Agent access to personal data shaped by RBAC, workflow policies, and audited OIDC MCP apps.}
+\cvitem{}{Kubernetes homelab (Terraform, ArgoCD, Prefect) maintained by an AI-driven software factory (least-privilege tokens, schema-validated handoffs, review gates) with RBAC and audited OIDC MCP apps.}
 
 \end{document}
