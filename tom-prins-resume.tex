@@ -9,8 +9,9 @@
 \usepackage[scale=0.92]{geometry}
 \usepackage{accsupp}
 
-% Prevent mid-word hyphenation (cleaner visuals and ATS text extraction).
+% Prevent word and hyphenated-compound breaks across lines (cleaner visuals and ATS text).
 \hyphenpenalty=10000
+\exhyphenpenalty=10000
 \emergencystretch=1.5em
 
 % Suppress icon-font glyphs from PDF text extraction while keeping icons aligned.
@@ -57,18 +58,17 @@
 
 \cventry
   {2023--Present}
-  {Lead Engineer / Engineering Manager}
+  {Engineering Manager (Lead Engineer)}
   {Gropyus}
   {Berlin (hybrid)}
-  {www.gropyus.com}
+  {\href{https://www.gropyus.com}{www.gropyus.com}}
   {
-    \emph{Parental leave: Oct 2024 -- Jan 2025, Aug 2026 -- Jan 2027}\\
-    Engineering manager and technical lead at a modular construction-tech company, spanning smart-factory manufacturing and onsite assembly.
+    Engineering manager and technical lead across two sequential teams at a modular construction-tech company, spanning smart-factory manufacturing and onsite assembly.
     \begin{itemize}
-      \item Led a product team (4 senior engineers, product, design) into agentic workflows -- Kanban, upfront PRD specs, custom skills, and parallel background agents, bringing the PM onto the same tooling and coaching engineers to direct and review agents. Backed by human PR review, unit/integration/acceptance tests, and gated releases, feature delivery rose even as headcount shrank while clearing P3+ quality backlog.
-      \item Led a smart-factory orchestration team (6 engineers, mid-level to staff, plus product and design) across multi-stakeholder boundaries, shipping the greenfield \emph{Process Designer} (Kotlin, TypeScript, Next.js, PostgreSQL). Essential to live production, it validated lot-size-one robotic assembly steps and caught missing or misassigned station materials pre-production for every element on the automated line, letting factory engineers resolve issues without tech as a bottleneck.
-      \item Line-managed all engineers across both teams (weekly 1:1s, performance reviews, onboarding); hired 3 senior engineers and supported promotions from mid-level to senior and senior to staff.
-      \item Co-own product roadmaps and cross-org boundaries -- partnering with product on discovery and scope trade-offs, and with the data team's tech lead to align product domains with the company-wide ontology.
+      \item Line-managed all engineers across both teams (up to 6 direct reports), owning performance reviews and onboarding; hired 3 senior engineers and supported promotions from mid-level to senior and senior to staff.
+      \item Led the onsite-assembly product team (senior engineers, product, design) building issue tracking, document management, and delivery scheduling for construction crews. Shifted delivery to agentic workflows -- Kanban, upfront PRD specs, custom skills, and parallel background agents, bringing the PM onto the same tooling and coaching engineers (including a new hire) to direct and review agents. Backed by human PR review, unit/integration/acceptance tests, and gated releases, feature delivery rose as the team shrank from 4 to 2--3 engineers, clearing P3+ quality backlog and cutting MTTR via fail-forward fixes.
+      \item Previously led a smart-factory orchestration team (6 engineers, mid-level to staff, plus product and design) across multi-stakeholder boundaries, co-designing the architecture, owning technical sign-off, and shipping the greenfield \emph{Process Designer} (Kotlin, TypeScript, Next.js, PostgreSQL). Essential to live production on two automated lines (about 20 stations), it validated lot-size-one robotic assembly steps and caught missing or misassigned station materials pre-production for thousands of building elements across three assembly sites, letting factory engineers resolve issues without tech as a bottleneck.
+      \item Co-owned product roadmaps and cross-org boundaries -- partnering with product on discovery and scope trade-offs, and with the data team's tech lead to align product domains with the company-wide ontology.
     \end{itemize}
   }
 
@@ -79,13 +79,13 @@
   {Senior Consultant \then{} Lead Consultant}
   {Thoughtworks}
   {Berlin}
-  {www.thoughtworks.com}
+  {\href{https://www.thoughtworks.com}{www.thoughtworks.com}}
   {
     Led embedded delivery teams on enterprise agile transformations, working alongside client engineers and managers to adopt modern delivery practices (testing, CI/CD, observability, safe releases, servant leadership).
     \begin{itemize}
-      \item Led a team delivering a shared navigation micro-frontend on AWS for a major German luxury automaker, maintaining pixel-perfect cross-device consistency across numerous subpages and teams.
-      \item Led a team of a dozen engineers, distributed between Germany and India, building the cloud backend serving over-the-air firmware updates to custom chips (enterprise IoT R\&D; Go microservices on Azure).
-      \item \emph{Performance Partner:} coached five engineers on career development, goal setting, and performance assessments.
+      \item Led a team delivering a shared navigation micro-frontend on AWS for a major German luxury automaker, maintaining pixel-perfect cross-device consistency and i18n for global markets across about 10 teams.
+      \item Led a team of 12 engineers, distributed between Germany and India, building the cloud backend serving over-the-air firmware updates to custom chips (enterprise IoT R\&D; Go microservices on Azure).
+      \item \emph{Performance Partner:} coached 5 engineers on career development, goal setting, and performance assessments.
     \end{itemize}
   }
 
@@ -96,7 +96,7 @@
   {Software Engineer \then{} Senior Software Engineer}
   {Tes}
   {London \then{} Remote}
-  {www.tes.com}
+  {\href{https://www.tes.com}{www.tes.com}}
   {
     Cross-functional agile team building products for educators worldwide, focused on the \emph{Employer Portal}.
     \begin{itemize}
@@ -133,6 +133,6 @@
 
 \section{Projects}
 
-\cvitem{}{Kubernetes homelab (Terraform, ArgoCD, Prefect) maintained by an AI-driven software factory (least-privilege tokens, schema-validated handoffs, review gates) with RBAC and audited OIDC MCP apps.}
+\cvitem{}{Kubernetes homelab (Terraform, ArgoCD, Prefect) maintained by an AI-driven software factory (least-privilege tokens, schema-validated handoffs, review gates); RBAC, audited OIDC MCP apps.}
 
 \end{document}
