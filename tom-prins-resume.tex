@@ -4,7 +4,7 @@
 \moderncvstyle{classic}
 \colorlet{firstnamecolor}{lastnamecolor}
 \nopagenumbers{}
-\linespread{1.10}
+\linespread{1.14}
 
 \usepackage[scale=0.92]{geometry}
 \usepackage{accsupp}
@@ -20,18 +20,21 @@
 % Thinner section rules than moderncv's default 0.95ex slab.
 \makeatletter
 \RenewDocumentCommand{\section}{sm}{%
-  \par\addvspace{2.2ex}%
+  \par\addvspace{2.6ex}%
   \phantomsection{}%
   \addcontentsline{toc}{section}{#2}%
   \cvitem[0ex]{\strut\raggedleft\raisebox{0.4ex}{\color{bodyrulecolor}\rule{\hintscolumnwidth}{0.25ex}}}{\strut\sectionstyle{#2}}%
   \par\nobreak\addvspace{1.1ex}\@afterheading}
 \makeatother
 
+% Breathing room between bullets in experience lists.
+\renewcommand*{\itemhooki}{\setlength{\itemsep}{2.5pt}\setlength{\topsep}{2pt}}
+
 % "A -> B" for promotions and moves within one position.
 \newcommand{\then}{$\,\to\,$}
 
 % Vertical gap between consecutive entries in a section.
-\newcommand{\entrygap}{\vspace*{2.5mm}}
+\newcommand{\entrygap}{\vspace*{3.5mm}}
 
 \name{Tom}{Prins}
 \extrainfo{%
@@ -46,7 +49,7 @@
 \makecvtitle
 
 % moderncv leaves a lot of space below the title; pull it back in.
-\vspace*{-7mm}
+\vspace*{-6mm}
 
 \section{Profile}
 
